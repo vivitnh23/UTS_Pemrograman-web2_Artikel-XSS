@@ -66,7 +66,14 @@ Berdasarkan rekomendasi **OWASP**, pencegahan XSS membutuhkan pendekatan berlapi
 4. Perhatikan bagian **Secure**: Browser hanya akan menampilkan kode tersebut sebagai teks murni tanpa mengeksekusinya.
 
 ---
+## OUTPUT DEMO
 
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/b730da73-c347-4b6e-8f37-8df1fe7a3196" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/e85185d4-6808-4b59-a6bf-2c3dc6b5f9e3" />
+
+
+
+---
 ## 📚 Referensi
 * Pebrianto, J., Susanto, R., & Prasetyo, T. (2025). *Implementasi dan pengujian teknik preventif Cross-Site Scripting (XSS) pada aplikasi PHP berdasarkan XSStrike*.
 * Nastiti, V. R. S., Akbi, D. R., & rekan-rekan. (2025).*Analisis keamanan website berbasis black-box fuzzing*.
